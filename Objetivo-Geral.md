@@ -1,1 +1,1 @@
-Descrição com Objetivo Geral
+O objetivo do projeto é construir uma aplicação que forneça controle e monitoramento sobre uma pessoa cadastrada para os usuários.

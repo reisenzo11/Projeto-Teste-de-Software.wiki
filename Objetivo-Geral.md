@@ -1,1 +1,1 @@
-O objetivo do projeto é construir uma aplicação que forneça controle e monitoramento sobre uma pessoa cadastrada para os usuários.
+Construir uma aplicação para controle e monitoramento de uma pessoa.

@@ -1,1 +1,1 @@
-Construir uma aplicação para controle e monitoramento de uma pessoa.
+## Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames médicos de um idoso, possibilitando o agendamento, consulta e organização de exames de forma simples e acessível.

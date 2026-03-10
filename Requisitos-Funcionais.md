@@ -1,1 +1,15 @@
-Requisitos Funcionais (Ordenados por prioridade)
+# Requisitos Funcionais (Ordenados por prioridade)
+
+## O sistema deve permitir o cadastro de usuários (familiares responsáveis).
+
+## O sistema deve permitir o cadastro de dados do idoso.
+
+## O sistema deve permitir agendar exames médicos.
+
+## O sistema deve permitir visualizar exames agendados.
+
+## O sistema deve permitir editar ou cancelar exames agendados.
+
+## O sistema deve exibir informações do exame (data, horário, local e tipo de exame).
+
+## O sistema deve armazenar o histórico de exames realizados.

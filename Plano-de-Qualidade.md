@@ -10,7 +10,7 @@ Os principais atributos de qualidade considerados para o sistema são:
 - Segurança
 
 ### Funcionalidade
-O sistema deve registrar e consultar corretamente datas e descrição de exames.
+O sistema deve registrar e consultar corretamente datas, horário e descrição de exames.
 
 ### Usabilidade
 O sistema deve ser fácil de usar para qualquer usuário.
@@ -19,7 +19,7 @@ O sistema deve ser fácil de usar para qualquer usuário.
 As operações do sistema devem ocorrer rapidamente.
 
 ### Segurança
-As informações devem ser protegidas para que somente quem possua acesso veja.
+As informações devem ser protegidas para que somente quem possua acesso as veja.
 
 ---
 

@@ -2,11 +2,15 @@
 
 ## RF01 – Cadastro de usuários (familiares responsáveis)
 
-- Classificação: Funcional
+* Classificação: Funcional
 - Descrição: O sistema deve permitir o cadastro de usuários do tipo familiar responsável, armazenando seus dados pessoais e de acesso.
 - Referência: Referência para as RdN e HdUs a partir das quais o requisito foi identificado.
 
-## O sistema deve permitir o cadastro de dados do idoso.
+## RF02 – Cadastro de dados do idoso
+
+- Classificação: Funcional
+- Descrição: O sistema deve permitir o cadastro de dados do idoso vinculado a um usuário responsável.
+- Referência: 
 
 ## O sistema deve permitir agendar exames médicos.
 

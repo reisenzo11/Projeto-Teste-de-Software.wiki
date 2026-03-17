@@ -6,8 +6,6 @@
 - Descrição: O sistema deve permitir o cadastro de usuários do tipo familiar responsável, armazenando seus dados pessoais e de acesso.
 - Referência: Referência para as RdN e HdUs a partir das quais o requisito foi identificado.
 
----
-
 ## O sistema deve permitir o cadastro de dados do idoso.
 
 ## O sistema deve permitir agendar exames médicos.

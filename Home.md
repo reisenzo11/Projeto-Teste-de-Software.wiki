@@ -1,4 +1,4 @@
-# 🚀 Projeto Teste de Software
+#  Projeto Teste de Software
 
 **Auxílio ao Cuidado Familiar Compartilhado da Saúde de Idosos**
 
@@ -6,10 +6,10 @@ Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Teste de Soft
 
 ---
 
-### 🎯 Objetivo Geral
+###  Objetivo Geral
 Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames médicos de um idoso, possibilitando o agendamento, consulta e organização de exames de forma simples e acessível.
 
-### 🎯 Objetivo Específico
+###  Objetivo Específico
 - Permitir o cadastro do idoso e de seus responsáveis.
 - Possibilitar o agendamento de exames médicos.
 - Permitir a consulta de exames já agendados.
@@ -19,7 +19,7 @@ Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os e
 
 ---
 
-### 📋 Principais Funcionalidades (Requisitos Funcionais)
+###  Principais Funcionalidades (Requisitos Funcionais)
 
 O sistema permite que a **família responsável**:
 - Cadastre o idoso e seus responsáveis (RF01 e RF02)
@@ -31,7 +31,7 @@ O sistema permite que a **família responsável**:
 
 ---
 
-### 📄 Páginas da Wiki
+###  Páginas da Wiki
 
 - [Home](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki) ← Você está aqui
 - [Histórias de Usuário](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
@@ -50,7 +50,7 @@ O sistema permite que a **família responsável**:
 
 ---
 
-### 🛠 Status Atual do Projeto (17/03/2026)
+###  Status Atual do Projeto (17/03/2026)
 - ✅ Documentação completa (objetivos, regras, requisitos, histórias de usuário e plano de qualidade)
 - ✅ Histórias de Usuário e Requisitos Funcionais priorizados
 - 🔄 Repositório de código em inicialização
@@ -70,7 +70,7 @@ Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento c
 
 ---
 
-**👥 Grupo**  
+** Grupo**  
 *(GABRIEL DIAS DOS ANJOS, FÁBIO HUDSON BRITO MENDES, ENZO REIS ALVES E GABRIEL MATEUS ARMONDES MARQUES NAVES)*
 
 **Repositório principal**: [github.com/reisenzo11/Projeto-Teste-de-Software](https://github.com/reisenzo11/Projeto-Teste-de-Software)

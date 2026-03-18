@@ -4,7 +4,7 @@
 
 * Classificação: Funcional
 - Descrição: O sistema deve permitir o cadastro de usuários do tipo familiar responsável, armazenando seus dados pessoais e de acesso.
-- Referência: Referência para as RdN e HdUs a partir das quais o requisito foi identificado.
+- Referência: RN01 e HU01.
 
 ---
 
@@ -12,7 +12,7 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve permitir o cadastro de dados do idoso vinculado a um usuário responsável.
-- Referência: 
+- Referência: HU02.
 
 ---
 
@@ -20,7 +20,7 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve permitir o agendamento de exames médicos para o idoso.
-- Referência:
+- Referência: RN02 e HU03.
 
 ---
 
@@ -28,7 +28,7 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve permitir a visualização dos exames médicos agendados para o idoso.
-- Referência:
+- Referência: HU04.
 
 ---
 
@@ -36,7 +36,7 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve permitir a edição dos dados de exames previamente agendados.
-- Referência:
+- Referência: HU05.
 
 ---
 
@@ -44,7 +44,7 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve permitir o cancelamento de exames médicos agendados.
-- Referência:
+- Referência: RN04 e HU06.
 
 ---
 
@@ -52,7 +52,7 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve exibir as informações detalhadas do exame, incluindo data, horário, local e tipo.
-- Referência:
+- Referência: HU07.
 
 ---
 
@@ -60,4 +60,4 @@
 
 - Classificação: Funcional
 - Descrição: O sistema deve armazenar e permitir a consulta do histórico de exames realizados pelo idoso.
-- Referência:
+- Referência: RN05 e HU07.

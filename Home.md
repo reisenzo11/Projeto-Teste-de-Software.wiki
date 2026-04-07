@@ -71,7 +71,7 @@ Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento c
 ---
 
 ** Grupo**  
-*(GABRIEL DIAS DOS ANJOS, FÁBIO HUDSON BRITO MENDES, ENZO REIS ALVES E GABRIEL MATEUS ARMONDES MARQUES NAVES)*
+*(ENZO REIS ALVES, FÁBIO HUDSON BRITO MENDES, GABRIEL DIAS DOS ANJOS E GABRIEL MATEUS ARMONDES MARQUES NAVES)*
 
 **Repositório principal**: [github.com/reisenzo11/Projeto-Teste-de-Software](https://github.com/reisenzo11/Projeto-Teste-de-Software)
 

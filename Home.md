@@ -51,14 +51,14 @@ O sistema permite que a **família responsável**:
 ---
 
 ###  Status Atual do Projeto (17/03/2026)
-- ✅ Documentação completa (objetivos, regras, requisitos, histórias de usuário e plano de qualidade)
-- ✅ Histórias de Usuário e Requisitos Funcionais priorizados
-- 🔄 Repositório de código em inicialização
-- 📌 Próximos passos: definir stack, criar estrutura de pastas e iniciar desenvolvimento do Back-end + Front-end do usuário
+-  Documentação completa (objetivos, regras, requisitos, histórias de usuário e plano de qualidade)
+-  Histórias de Usuário e Requisitos Funcionais priorizados
+-  Repositório de código em inicialização
+-  Próximos passos: definir stack, criar estrutura de pastas e iniciar desenvolvimento do Back-end + Front-end do usuário
 
 ---
 
-### 📌 Tema do Projeto (conforme enunciado da disciplina)
+###  Tema do Projeto (conforme enunciado da disciplina)
 **Tecnologias para auxílio ao cuidado familiar compartilhado da saúde de idosos**  
 Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento compartilhado de exames médicos entre família e provedores de saúde.
 
@@ -77,4 +77,4 @@ Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento c
 
 ---
 
-**Última atualização**: 17 de março de 2026
+**Última atualização**: 07 de abril de 2026

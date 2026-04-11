@@ -50,7 +50,7 @@ O sistema permite que a **família responsável**:
 
 ---
 
-###  Status Atual do Projeto (17/03/2026)
+###  Status Atual do Projeto (11/04/2026)
 -  Documentação completa (objetivos, regras, requisitos, histórias de usuário e plano de qualidade)
 -  Histórias de Usuário e Requisitos Funcionais priorizados
 -  Repositório de código em inicialização

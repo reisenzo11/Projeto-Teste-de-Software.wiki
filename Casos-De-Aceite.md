@@ -1,5 +1,3 @@
-# Casos de Aceite
-
 Os casos de aceite estão descritos no formato **Given-When-Then** para facilitar o desenvolvimento e os testes.
 
 ### Casos de Aceite das Regras de Negócio

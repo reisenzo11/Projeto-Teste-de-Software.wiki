@@ -1,4 +1,4 @@
-#  Projeto Soluções Computacionais
+#  Projeto Teste de Software
 
 **Auxílio ao Cuidado Familiar Compartilhado da Saúde de Idosos (ExameCare)**
 

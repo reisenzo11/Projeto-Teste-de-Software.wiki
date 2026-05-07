@@ -1,6 +1,6 @@
 Os casos de aceite estão descritos no formato **Given-When-Then** (BDD) para facilitar o desenvolvimento, os testes manuais e a validação dos requisitos.
 
-**Última atualização:** 11 de abril de 2026  
+**Última atualização:** 07 de maio de 2026  
 
 ---
 
@@ -54,47 +54,62 @@ Os casos de aceite estão descritos no formato **Given-When-Then** (BDD) para fa
   When acessa a opção de cadastrar idoso e preenche nome, data de nascimento e outros dados básicos  
   Then o idoso deve ser cadastrado e vinculado ao familiar, podendo cadastrar múltiplos idosos.
 
-**RF03 – Agendamento de exames médicos**  
-- Given que existe um idoso cadastrado  
-  When o familiar seleciona o idoso, informa data futura, tipo de exame e local, e confirma o agendamento  
-  Then o exame deve ser criado com status "Agendado".
+**RF03 – Consultar dados pessoais do idoso**  
+- Given que o familiar está autenticado e possui ao menos um idoso cadastrado  
+  When acessa o perfil do idoso  
+  Then o sistema deve exibir os dados pessoais do idoso: nome, data de nascimento, CPF e informações de contato.
 
-**RF04 – Visualização de exames agendados**  
+**RF04 – Editar dados pessoais do idoso**  
+- Given que o familiar está autenticado e possui um idoso cadastrado  
+  When acessa a edição do perfil, altera um ou mais campos e confirma  
+  Then o sistema deve salvar as alterações e exibir os dados atualizados no perfil do idoso.
+
+**RF05 – Excluir idoso do sistema**  
+- Given que o familiar está autenticado e seleciona um idoso para exclusão  
+  When confirma a exclusão na tela de confirmação  
+  Then o sistema deve remover o idoso e todos os exames vinculados a ele, exibindo mensagem de sucesso.
+
+**RF06 – Agendamento de exames médicos**  
+- Given que existe um idoso cadastrado  
+  When preenche data futura, local, seleciona o tipo de exame e a especialidade do médico solicitante a partir das listas padronizadas, e confirma  
+  Then o exame deve ser criado com status "Agendado" e dois e-mails de lembrete devem ser agendados: um para 5 dias antes e outro para 1 dia antes da data do exame.
+
+**RF07 – Visualização de exames agendados**  
 - Given que existem exames agendados para um idoso  
   When o familiar acessa a tela de exames agendados  
   Then todos os exames futuros devem ser exibidos com data, horário, tipo e local.
 
-**RF05 – Edição de exames agendados**  
+**RF08 – Edição de exames agendados**  
 - Given que existe um exame com data futura  
-  When o usuário altera os dados (data futura, tipo ou local) e confirma  
-  Then o exame deve ser atualizado corretamente.
+  When o familiar altera data, local, tipo de exame ou especialidade e confirma  
+  Then o exame deve ser atualizado e os e-mails de lembrete pendentes devem ser reagendados de acordo com a nova data.
 
-**RF06 – Cancelamento de exames agendados**  
+**RF09 – Cancelamento de exames agendados**  
 - Given que existe um exame com data futura  
   When o familiar solicita o cancelamento  
   Then o exame deve ser removido da lista de agendados e registrado como cancelado (se aplicável).
 
-**RF07 – Exibição de informações do exame**  
+**RF10 – Exibição de informações do exame**  
 - Given que existe um exame agendado ou realizado  
   When o usuário seleciona o exame para visualizar detalhes  
-  Then devem ser exibidas todas as informações: data, horário, local, tipo e status.
+  Then o sistema deve exibir: data, horário, local, tipo de exame, especialidade do médico solicitante e status atual do exame.
 
-**RF08 – Histórico de exames realizados**  
+**RF11 – Histórico de exames realizados**  
 - Given que existem exames marcados como realizados  
   When o familiar acessa o histórico de exames  
   Then todos os exames realizados devem ser listados, com possibilidade de filtro por data ou tipo.
 
-**RF09 – Autenticação de usuário**  
+**RF12 – Autenticação de usuário**  
 - Given que o usuário possui conta cadastrada  
   When informa e-mail e senha corretos na tela de login  
   Then o acesso deve ser concedido e o usuário redirecionado para a tela principal.
 
-**RF10 – Recuperação de senha**  
+**RF13 – Recuperação de senha**  
 - Given que o usuário esqueceu a senha  
   When solicita recuperação informando o e-mail cadastrado  
   Then o sistema deve enviar um link ou código para redefinição de senha.
 
-**RF11 – Confirmação de realização de exame**  
+**RF14 – Confirmação de realização de exame**  
 - Given que existe um exame agendado com data igual ou anterior à atual  
   When o familiar marca o exame como "Realizado" (opcionalmente adicionando observação)  
   Then o exame deve ser movido automaticamente para o histórico e bloqueado para edições ou cancelamentos.

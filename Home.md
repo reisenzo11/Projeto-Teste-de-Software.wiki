@@ -33,15 +33,15 @@ O sistema permite que a **família responsável**:
 
 ###  Páginas da Wiki
 
-- [Home](https://github.com/Gabriel-Armondes/Projeto-ExameCare/Wiki) ← Você está aqui
-- [Casos De Aceite](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Casos-De-Aceite)
-- [Histórias de Usuário](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Histórias-de-Usuário)
-- [Objetivo Específico](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Específico)
-- [Objetivo Geral](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Objetivo-Geral)
-- [Plano de Qualidade](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Plano-de-Qualidade)
-- [Regras de Negócio](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Regras-de-Negócio)
-- [Requisitos Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Funcionais)
-- [Requisitos Não Funcionais](https://github.com/Gabriel-Armondes/Projeto-ExameCare/wiki/Requisitos-Não-Funcionais)
+- [Home](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki) ← Você está aqui
+- [Casos De Aceite](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Casos-De-Aceite)
+- [Histórias de Usuário](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
+- [Objetivo Específico](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Objetivo-Espec%C3%ADfico)
+- [Objetivo Geral](https://github.com/reisenzo11/Projeto-ExameCare/wiki/Objetivo-Geral)
+- [Plano de Qualidade](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Plano-de-Qualidade)
+- [Regras de Negócio](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Regras-de-Neg%C3%B3cio)
+- [Requisitos Funcionais](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Requisitos-Funcionais)
+- [Requisitos Não Funcionais](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Requisitos-N%C3%A3o-Funcionais)
 
 **Páginas em construção** (próximas a serem criadas):
 - Arquitetura do Sistema

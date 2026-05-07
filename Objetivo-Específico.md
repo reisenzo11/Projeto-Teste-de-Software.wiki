@@ -4,7 +4,7 @@
 
 ### Permitir a consulta de exames já agendados.
 
-### Armazenar informações básicas sobre os exames (data, local, tipo de exame).
+### Armazenar informações básicas sobre os exames (data, local, tipo de exame e especialidade do medico que o solicitou).
 
 ### Facilitar o acompanhamento da rotina médica do idoso pelos familiares.
 

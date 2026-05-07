@@ -12,7 +12,7 @@
 
 ---
 
-## HU03 - Recuperação de senha
+## HU03 - Recuperação de Senha
 ### Como: familiar responsável
 ### Eu quero: recuperar o acesso à minha conta caso esqueça a senha
 ### Para que: eu não perca o acesso às informações de saúde do idoso.
@@ -26,65 +26,73 @@
 
 ---
 
-## HU05 - Agendamento de Exame
+## HU05 - Consultar Dados Pessoais do Idoso
 ### Como: familiar responsável
-### Eu quero: registrar um novo exame médico para o idoso, informando data, tipo e local
-### Para que: eu consiga organizar os cuidados médicos dele.
+### Eu quero: visualizar os dados pessoais do idoso cadastrado
+### Para que: eu possa verificar se as informações estão corretas.
 
 ---
 
-## HU06 - Consultar Exames agendados
+## HU06 - Editar Dados Pessoais do Idoso
+### Como: familiar responsável
+### Eu quero: editar os dados pessoais do idoso cadastrado
+### Para que: eu possa corrigir informações incorretas do perfil do idoso.
+
+---
+
+## HU07 - Excluir Idoso do Sistema
+### Como: familiar responsável
+### Eu quero: excluir um idoso já cadastrado no sistema
+### Para que: eu possa excluir dados de um idoso cujo cadastro foi criado incorretamente.
+
+---
+
+## HU08 - Agendamento de Exame
+### Como: familiar responsável
+### Eu quero: registrar um novo exame médico para o idoso, informando data, local, selecionando o tipo de exame e a especialidade do médico que o solicitou a partir de listas padronizadas
+### Para que: registrar um novo exame médico para o idoso, informando data, local, selecionando o tipo de exame e a especialidade do médico que o solicitou a partir de listas padronizadas.
+
+---
+
+## HU09 - Consultar Exames Agendados
 ### Como: familiar responsável
 ### Eu quero: visualizar os exames já agendados
 ### Para que: eu saiba quando e onde eles serão realizados.
 
 ---
 
-## HU07 - Editar Exame
+## HU10 - Editar Exame
 ### Como: familiar responsável
 ### Eu quero: alterar as informações de um exame já registrado
 ### Para que: eu possa corrigir informações ou alterar a data.
 
 ---
 
-## HU08 - Cancelar Exame
+## HU11 - Cancelar Exame
 ### Como: familiar responsável
 ### Eu quero: cancelar um exame que não será mais realizado
 ### Para que: eu possa reorganizar o atendimento médico do idoso.
 
 ---
 
-## HU09 - Confirmar realização de exame
+## HU12 - Confirmar Realização de Exame
 ### Como: familiar responsável
 ### Eu quero: marcar um exame como realizado
 ### Para que: ele seja registrado no histórico e eu possa acompanhar os cuidados médicos do idoso.
 
 ---
 
-## HU10 - Visualizar Histórico de exames
+## HU13 - Visualizar Histórico de Exames
 ### Como: familiar responsável
 ### Eu quero: consultar exames já realizados
 ### Para que: eu possa acompanhar a evolução dos cuidados médicos do idoso e ter um registro completo dos exames realizados.
 
 ---
 
-## HU11 - Notificação
+## HU14 - Notificação
 ### Como: familiar responsável
-### Eu quero: receber uma notificação antes da data do exame
+### Eu quero: receber dois e-mails de lembrete antes da data do exame, um com 5 dias de antecedência e outro com 1 dia de antecedência, contendo as informações do exame, como data, local, tipo e especialidade do médico solicitante
 ### Para que: eu não esqueça de levar o idoso no dia e horário corretos.
 
----
-
-## HU12 - Multi cadastros
-### Como: familiar responsável
-### Eu quero: quero cadastrar mais de um idoso na mesma conta
-### Para que: eu possa gerenciar os exames de toda a família em um único lugar.
-
----
-
-## HU13 - Logout
-### Como: familiar responsável
-### Eu quero: fazer logout da minha conta
-### Para que: eu garanta que ninguém mais tenha acesso às informações de saúde do idoso no meu dispositivo.
 
 

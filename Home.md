@@ -75,7 +75,7 @@ Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento c
 ** Grupo**  
 *(ENZO REIS ALVES, FÁBIO HUDSON BRITO MENDES, GABRIEL MATEUS ARMONDES MARQUES NAVES, GABRIEL DIAS DOS ANJOS)*
 
-**Repositório principal**: [github.com/Gabriel-Armondes/Projeto-ExameCare](https://github.com/Gabriel-Armondes/Projeto-ExameCare)
+**Repositório principal**: [github.com/reisenzo11/Projeto-Teste-de-Software](https://github.com/reisenzo11/Projeto-Teste-de-Software)
 
 ---
 

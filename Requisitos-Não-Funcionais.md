@@ -2,7 +2,7 @@
 
 ## RNF01 – Responsividade e Suporte Mobile
 * Classificação: Não Funcional
-- Descrição: O sistema deve ser responsivo (mobile-first) e funcionar corretamente em smartphones Android e iOS nas versões mais recentes.
+- Descrição: O sistema deve ser responsivo (mobile-first) e funcionar corretamente em smartphones Android e iOS nas versões mais recentes, bem como em navegadores web modernos (Chrome, Firefox, Safari e Edge) em suas versões estáveis mais recentes.
 - Referência: Público-alvo principal (familiares de idosos).
 
 ## RNF02 – Desempenho

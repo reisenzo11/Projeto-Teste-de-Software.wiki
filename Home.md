@@ -2,7 +2,7 @@
 
 **Auxílio ao Cuidado Familiar Compartilhado da Saúde de Idosos (ExameCare)**
 
-Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Soluções Computacionais!
+Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Teste de Software!
 
 ---
 
@@ -79,4 +79,4 @@ Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento c
 
 ---
 
-**Última atualização**: 07 de maio de 2026
+**Última atualização**: 13 de maio de 2026

@@ -1,82 +1,36 @@
-#  Projeto Teste de Software
+# Wiki ExameCare
 
-**Auxílio ao Cuidado Familiar Compartilhado da Saúde de Idosos (ExameCare)**
+Bem-vindo a wiki do projeto ExameCare, um MVP web para familiares organizarem exames medicos de idosos. Esta documentacao apresenta a modelagem de testes, rastreabilidade, riscos do produto e casos de teste planejados a partir do comportamento real implementado no sistema.
 
-Bem-vindo à Wiki oficial do projeto desenvolvido na disciplina de Teste de Software!
+## Paginas principais
 
----
+| Pagina | Conteudo |
+|---|---|
+| [Analise e Controle de Risco de Produto](Analise-e-Controle-de-Risco) | FMEA, riscos priorizados, controles de risco e criterios de aceite. |
+| [Modelagem de Casos de Teste](Modelagem) | Tecnicas de caixa preta, particoes, valores de borda, tabelas de decisao e transicao de estados. |
+| [Modelo de Caso de Teste](Modelo-de-Caso-de-Teste) | Template e casos de teste reais de aceite e controle de falha. |
+| [Matriz de Rastreabilidade](Rastreabilidade) | Relacao entre requisitos, riscos, casos de teste e artefatos do codigo. |
 
-###  Objetivo Geral
-Desenvolver um aplicativo que permita aos familiares gerenciar e acompanhar os exames médicos de um idoso, possibilitando o agendamento, consulta e organização de exames de forma simples e acessível.
+## Contexto do produto
 
-###  Objetivo Específico
-- Permitir o cadastro do idoso e de seus responsáveis.
-- Possibilitar o agendamento de exames médicos.
-- Permitir a consulta de exames já agendados.
-- Armazenar informações básicas sobre os exames (data, local, tipo de exame).
-- Facilitar o acompanhamento da rotina médica do idoso pelos familiares.
-- Organizar o histórico de exames realizados.
+O ExameCare permite:
 
----
+- cadastro de responsavel com consentimento;
+- login, logout e bloqueio temporario apos tentativas invalidas;
+- cadastro de idosos com validacao de nascimento e CPF;
+- agendamento, edicao, cancelamento e conclusao de exames;
+- historico de exames realizados;
+- lembretes visuais para exames em 1 ou 5 dias;
+- auditoria local das acoes de exame;
+- alto contraste persistido por usuario.
 
-###  Principais Funcionalidades (Requisitos Funcionais)
+## Fluxo sugerido de leitura
 
-O sistema permite que a **família responsável**:
-- Cadastre o idoso e seus responsáveis (RF01 e RF02)
-- Agende exames médicos (RF03)
-- Visualize, edite e cancele exames agendados (RF04, RF05, RF06)
-- Consulte informações detalhadas e o histórico completo de exames (RF07 e RF08)
+1. Comece por [Analise e Controle de Risco de Produto](Analise-e-Controle-de-Risco) para entender os riscos principais.
+2. Leia [Modelagem de Casos de Teste](Modelagem) para ver como os testes foram derivados.
+3. Use [Modelo de Caso de Teste](Modelo-de-Caso-de-Teste) para executar os casos manualmente.
+4. Consulte [Matriz de Rastreabilidade](Rastreabilidade) para confirmar cobertura de requisitos e riscos.
 
-**Em breve**: Front-end de Gerenciamento para clínicas/laboratórios (confirmação, cancelamento e visualização da agenda).
+## Observacao
 
----
-
-###  Páginas da Wiki
-
-- [Home](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki) ← Você está aqui
-- [Casos De Aceite](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Casos-De-Aceite)
-- [Histórias de Usuário](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Hist%C3%B3rias-de-Usu%C3%A1rio)
-- [Objetivo Específico](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Objetivo-Espec%C3%ADfico)
-- [Objetivo Geral](https://github.com/reisenzo11/Projeto-ExameCare/wiki/Objetivo-Geral)
-- [Plano de Qualidade](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Plano-de-Qualidade)
-- [Regras de Negócio](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Regras-de-Neg%C3%B3cio)
-- [Requisitos Funcionais](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Requisitos-Funcionais)
-- [Requisitos Não Funcionais](https://github.com/reisenzo11/Projeto-Teste-de-Software/wiki/Requisitos-N%C3%A3o-Funcionais)
-
-**Páginas em construção** (próximas a serem criadas):
-- Arquitetura do Sistema
-- Stack Tecnológica 
-- Requisitos do Front-end de Gerenciamento
-- Plano de Testes
-- Diagramas (Casos de Uso, Componentes e Sequência)
-
----
-
-###  Status  do Projeto (11/04/2026)
--  Documentação completa (objetivos, regras, requisitos, histórias de usuário e plano de qualidade)
--  Histórias de Usuário e Requisitos Funcionais priorizados
--  Repositório de código em inicialização
--  Próximos passos: definir stack, criar estrutura de pastas e iniciar desenvolvimento do Back-end + Front-end do usuário
-
----
-
-###  Tema do Projeto (conforme enunciado da disciplina)
-**Tecnologias para auxílio ao cuidado familiar compartilhado da saúde de idosos**  
-Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento compartilhado de exames médicos entre família e provedores de saúde.
-
-**Componentes obrigatórios** (em desenvolvimento):
-- Front-end do usuário (família)
-- Front-end de gerenciamento do serviço (clínica/laboratório)
-- Servidor (Back-end)
-- API para comunicação entre fronts e back-end
-
----
-
-** Grupo**  
-*(ENZO REIS ALVES, FÁBIO HUDSON BRITO MENDES, GABRIEL MATEUS ARMONDES MARQUES NAVES, GABRIEL DIAS DOS ANJOS)*
-
-**Repositório principal**: [github.com/reisenzo11/Projeto-Teste-de-Software](https://github.com/reisenzo11/Projeto-Teste-de-Software)
-
----
-
-**Última atualização**: 29 de maio de 2026
+Os documentos foram elaborados a partir do repositorio Git e do codigo atual do MVP. O sistema roda localmente no navegador, usando `localStorage` para dados e `sessionStorage` para sessao.

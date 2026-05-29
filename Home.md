@@ -143,3 +143,68 @@ Matriz de Rastreabilidade | Relacionar requisitos, riscos, testes e evidências 
 <li>Alternar alto contraste e manter essa preferência por usuário.</li></ul><!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment--><h2 dir="auto">Arquivos do Projeto</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div><div><div dir="auto">
+Arquivo | Papel no Projeto
+-- | --
+index.html | Estrutura HTML mínima e ponto de montagem da aplicação.
+app.js | Código principal do MVP, contendo estado, renderização, validações, autenticação, pacientes, exames, lembretes e auditoria.
+styles.css | Estilos responsivos, tema visual, alto contraste, modais, cards e layout.
+README.md | Instruções gerais de execução e validação manual do projeto.
+Home.md | Página inicial da wiki.
+Analise-e-Controle-de-Risco.md | Análise FMEA e controles de risco.
+Modelagem.md | Modelagem dos testes e técnicas utilizadas.
+Modelo-de-Caso-de-Teste.md | Template e casos de teste detalhados.
+Rastreabilidade.md | Matriz de requisitos, riscos, testes e artefatos.
+
+</div></div></div><!--EndFragment-->
+</body>
+</html>

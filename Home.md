@@ -2,7 +2,7 @@
 
 Bem-vindo a wiki do projeto ExameCare, um MVP web para familiares organizarem exames medicos de idosos. Esta documentacao apresenta a modelagem de testes, rastreabilidade, riscos do produto e casos de teste planejados a partir do comportamento real implementado no sistema.
 
-## Paginas principais
+## Paginas da wiki
 
 | Pagina | Conteudo |
 |---|---|
@@ -10,6 +10,8 @@ Bem-vindo a wiki do projeto ExameCare, um MVP web para familiares organizarem ex
 | [Modelagem de Casos de Teste](Modelagem) | Tecnicas de caixa preta, particoes, valores de borda, tabelas de decisao e transicao de estados. |
 | [Modelo de Caso de Teste](Modelo-de-Caso-de-Teste) | Template e casos de teste reais de aceite e controle de falha. |
 | [Matriz de Rastreabilidade](Rastreabilidade) | Relacao entre requisitos, riscos, casos de teste e artefatos do codigo. |
+
+As paginas de Relatorio, Modelagem de Teste de Interface e Implementacao nao foram incluidas neste indice, conforme definido para esta entrega.
 
 ## Contexto do produto
 

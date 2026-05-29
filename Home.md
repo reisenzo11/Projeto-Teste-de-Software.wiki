@@ -79,4 +79,4 @@ Sistema simples, focado em **uma única coisa muito bem feita**: gerenciamento c
 
 ---
 
-**Última atualização**: 13 de maio de 2026
+**Última atualização**: 29 de maio de 2026

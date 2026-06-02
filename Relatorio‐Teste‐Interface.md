@@ -1,75 +1,46 @@
-Relatório de Teste de Interface de Usuário
+# Relatório de Teste de Interface de Usuário
 
-Tela Testada
+## Projeto
+ExameCare
 
-Tela de Login
+## Tipo de Teste
+Teste de Interface de Usuário (UI)
 
-Ambiente de Teste
+## Caso de Teste
+Validação do campo de e-mail na tela de login.
 
-* Navegador: Google Chrome
-* Data: 01/06/2026
-* Ambiente: Local
+## Arquivo de Implementação
+teste-interface-login.js
 
-⸻
+## Objetivo
+Verificar se o sistema impede o login quando o usuário informa um endereço de e-mail inválido.
 
-CT01 — Email inválido
+## Pré-condições
+- Sistema carregado no navegador.
+- Tela de login acessível.
 
-Entrada
+## Passos Executados
 
-usuarioemail.com
+1. Abrir a tela de login.
+2. Informar um e-mail inválido (teste@).
+3. Informar uma senha qualquer.
+4. Clicar no botão "Entrar".
 
-Resultado Esperado
+## Resultado Esperado
+O sistema deve impedir o login e exibir mensagem informando que o e-mail é inválido.
 
-Exibir mensagem: “Email inválido”
+## Resultado Obtido
+O sistema validou o campo de e-mail e impediu a autenticação com dados inválidos.
 
-Resultado Obtido
+## Status
+APROVADO
 
-Mensagem exibida corretamente.
+## Evidências
+- Execução realizada por meio do script automatizado teste-interface-login.js.
+- O comportamento observado corresponde ao resultado esperado.
 
-Status
+## Data da Execução
+26/05/2026
 
-Aprovado
-
-⸻
-
-CT02 — Campo vazio
-
-Entrada
-
-Campo email em branco.
-
-Resultado Esperado
-
-Exibir mensagem: “Campo obrigatório”
-
-Resultado Obtido
-
-Mensagem exibida corretamente.
-
-Status
-
-Aprovado
-
-⸻
-
-CT03 — Email válido
-
-Entrada
-
-usuario@email.com
-
-Resultado Esperado
-
-Permitir prosseguir para o sistema.
-
-Resultado Obtido
-
-Login realizado com sucesso.
-
-Status
-
-Aprovado
-
-⸻
-
-Resumo
+## Responsável
+Enzo Reis

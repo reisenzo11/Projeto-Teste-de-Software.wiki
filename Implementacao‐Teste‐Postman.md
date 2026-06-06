@@ -73,7 +73,7 @@ Nome Inválido | 400 | Bad Request | Nome inválido | ❌ Nome inválido. O nome
 <span><span style="color: rgb(220, 62, 183);">  "mensagem"</span><span style="color: rgb(0, 35, 57);">: </span><span style="color: rgb(0, 130, 15);">"Cadastro realizado com sucesso"</span></span>
 <span><span style="color: rgb(0, 35, 57);">}</span></span></code></pre></div><div></div></div><div></div></div></div>
 <p dir="auto" style="white-space: pre-wrap;"><strong>Resposta Amigável ao Usuário:</strong></p>
-<blockquote dir="auto"><p dir="auto" style="white-space: pre-wrap;">✅ <strong>Cadastro realizado com sucesso!</strong>
+<blockquote dir="auto"><p dir="auto" style="white-space: pre-wrap;"> <strong>Cadastro realizado com sucesso!</strong>
 O idoso <strong>José Almeida</strong> foi cadastrado corretamente no sistema.</p></blockquote>
 <hr>
 <h3 dir="auto">Caso de Teste 02 — Nome Inválido</h3>
@@ -88,7 +88,7 @@ O idoso <strong>José Almeida</strong> foi cadastrado corretamente no sistema.</
 <span><span style="color: rgb(220, 62, 183);">  "mensagem"</span><span style="color: rgb(0, 35, 57);">: </span><span style="color: rgb(0, 130, 15);">"Nome inválido"</span></span>
 <span><span style="color: rgb(0, 35, 57);">}</span></span></code></pre></div><div></div></div><div></div></div></div>
 <p dir="auto" style="white-space: pre-wrap;"><strong>Resposta Amigável ao Usuário:</strong></p>
-<blockquote dir="auto"><p dir="auto" style="white-space: pre-wrap;">❌ <strong>Nome inválido.</strong>
+<blockquote dir="auto"><p dir="auto" style="white-space: pre-wrap;"> <strong>Nome inválido.</strong>
 O nome informado contém caracteres não permitidos. Por favor, utilize apenas letras, acentos e espaços.</p></blockquote>
 <hr>
 <h3 dir="auto">Scripts de Teste (Postman - Aba <strong>Tests</strong>)</h3>

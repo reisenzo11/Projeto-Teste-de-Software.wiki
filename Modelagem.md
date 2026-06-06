@@ -70,11 +70,19 @@ Foram usadas técnicas de caixa preta alinhadas aos dados e regras reais do cód
 
 ### 5.1 Senha
 
-| Valor | Esperado | Caso |
-|---|---|---|
-| 7 caracteres | Rejeitar | TF2 |
-| 8 caracteres | Aceitar | T1 |
-| 9 caracteres | Aceitar | T1 |
+A senha deve possuir no mínimo 8 caracteres.
+
+| Valor | Descrição | Esperado | Caso |
+|---|---|---|---|
+| Campo vazio | Nenhum caractere informado | Rejeitar | TF1 |
+| 1 caractere | Muito abaixo do mínimo | Rejeitar | TF2 |
+| 7 caracteres | Abaixo do limite mínimo | Rejeitar | TF3 |
+| 8 caracteres | Limite mínimo aceito | Aceitar | T1 |
+| 9 caracteres | Acima do limite mínimo | Aceitar | T2 |
+| 20 caracteres | Valor alto válido | Aceitar | T3 |
+| 50 caracteres | Limite muito grande | Aceitar | T4 |
+| Caracteres especiais | Senha com símbolos | Aceitar | T5 |
+| Letras e números | Senha alfanumérica | Aceitar | T6 |
 
 ### 5.2 Data de nascimento
 

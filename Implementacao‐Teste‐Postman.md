@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><p dir="auto" style="white-space: pre-wrap;"><strong>-- Testes Postman - Cadastro de Idoso</strong></p>
-<p dir="auto" style="white-space: pre-wrap;"><strong>Com os conteúdos desses arquivos, utilizaremos por todo o projeto. (podendo ter novas adições)</strong></p>
+
 <hr>
 <h3 dir="auto">Endpoint Testado</h3>
 <p dir="auto" style="white-space: pre-wrap;"><strong><span>POST http://localhost:8080/idoso/cadastro</span></strong></p>

@@ -114,11 +114,17 @@ A data do exame deve ser futura.
 
 ### 5.4 Tentativas de login
 
-| Valor | Esperado | Caso |
-|---|---|---|
-| 1 a 4 falhas | Mensagem de credenciais inválidas, sem bloqueio | TF4 |
-| 5 falhas | Definir `lockedUntil` por 5 minutos | TF4 |
-| Login durante bloqueio | Mensagem de bloqueio temporário | TF4 |
+### Regra:
+Após 5 tentativas inválidas, a conta deve ser bloqueada por 5 minutos.
+
+| Valor | Descrição | Esperado | Caso |
+|---|---|---|---|
+| Campo vazio | Login não informado | Rejeitar tentativa | TF1 |
+| 1 a 4 falhas | Tentativas inválidas | Exibir mensagem de credenciais inválidas | TF2 |
+| 5 falhas | Limite atingido | Bloquear conta por 5 minutos | TF3 |
+| Login durante bloqueio | Tentativa antes do desbloqueio | Exibir mensagem de bloqueio | TF4 |
+| Login após 5 minutos | Bloqueio expirado | Permitir nova tentativa | T1 |
+| Login correto | Credenciais válidas | Permitir acesso | T2 |
 
 ## 6. Tabela de decisão: salvar exame
 

@@ -19,42 +19,37 @@
 | Campos obrigatórios ausentes (Futuro) | **400** | Bad Request | `{"message": "Campos obrigatórios ausentes"}` | ❌ Por favor, preencha todos os campos obrigatórios. |
 | Idade inválida (Futuro) | **400** | Bad Request | `{"message": "Idade inválida"}` | ❌ Idade inválida. Informe uma idade entre 60 e 120 anos. |
 
-Caso de Teste 01 — Cadastro Válido
-Body da Requisição
+# Casos de Teste da API
+
+## Caso de Teste 01 — Cadastro Válido
+
+### Body da Requisição
+
+```json
 {
   "nome": "José Almeida",
   "idade": 70,
   "responsavel": "Maria Silva"
 }
-Resposta Esperada (JSON)
+```
+
+### Resposta Esperada
+
+```json
 {
   "mensagem": "Cadastro realizado com sucesso"
 }
-Resposta Amigável ao Usuário
+```
 
-✅ Cadastro realizado com sucesso!
+### Resposta Amigável ao Usuário
 
-O idoso José Almeida foi cadastrado corretamente no sistema.
+> ✅ Cadastro realizado com sucesso!
+>
+> O idoso José Almeida foi cadastrado corretamente no sistema.
 
-Caso de Teste 02 — Nome Inválido
-Body da Requisição
-{
-  "nome": "@@@123",
-  "idade": 70,
-  "responsavel": "Maria Silva"
-}
-Resposta Esperada (JSON)
-{
-  "mensagem": "Nome inválido"
-}
-Resposta Amigável ao Usuário
+### Script de Teste (Postman)
 
-❌ Nome inválido.
-
-O nome informado contém caracteres não permitidos. Por favor, utilize apenas letras, acentos e espaços.
-
-Scripts de Teste (Postman - Aba Tests)
-Caso de Teste 01 — Cadastro Válido
+```javascript
 pm.test("Status code deve ser 201", function () {
     pm.response.to.have.status(201);
 });
@@ -63,7 +58,39 @@ pm.test("Mensagem de sucesso", function () {
     var json = pm.response.json();
     pm.expect(json.mensagem).to.eql("Cadastro realizado com sucesso");
 });
-Caso de Teste 02 — Nome Inválido
+```
+
+---
+
+## Caso de Teste 02 — Nome Inválido
+
+### Body da Requisição
+
+```json
+{
+  "nome": "@@@123",
+  "idade": 70,
+  "responsavel": "Maria Silva"
+}
+```
+
+### Resposta Esperada
+
+```json
+{
+  "mensagem": "Nome inválido"
+}
+```
+
+### Resposta Amigável ao Usuário
+
+> ❌ Nome inválido.
+>
+> O nome informado contém caracteres não permitidos. Por favor, utilize apenas letras, acentos e espaços.
+
+### Script de Teste (Postman)
+
+```javascript
 pm.test("Status code deve ser 400", function () {
     pm.response.to.have.status(400);
 });
@@ -72,3 +99,4 @@ pm.test("Mensagem de erro", function () {
     var json = pm.response.json();
     pm.expect(json.mensagem).to.eql("Nome inválido");
 });
+```

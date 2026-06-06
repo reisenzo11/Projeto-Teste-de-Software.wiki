@@ -131,13 +131,13 @@ Estados reais: `Agendado`, `Realizado`, `Cancelado`.
 
 | Estado inicial | Ação | Condição | Estado final | Caso |
 |---|---|---|---|---|
-| Novo | Salvar exame valido | Data futura e campos obrigatórios | Agendado | T4 |
-| Agendado | Editar | Data futura | Agendado | T7 |
-| Agendado | Cancelar | Data futura e confirmação | Cancelado | T9 |
-| Agendado | Marcar realizado | Confirmação | Realizado | T5 |
-| Agendado vencido | Marcar realizado | Confirmação | Realizado | TF12 |
-| Realizado | Editar ou cancelar | Qualquer data | Permanece Realizado | TF10 |
-| Cancelado | Editar ou concluir | Qualquer data | Permanece Cancelado | TF11 |
+| Novo | Salvar exame valido | Data futura e campos obrigatórios | Exame marcado com sucesso| T4 |
+| Agendado | Editar | Data futura | Exame marcado com sucesso | T7 |
+| Agendado | Cancelar | Data futura e confirmação | Exame cancelado pelo usuário | T9 |
+| Agendado | Marcar realizado | Confirmação | Exame concluído com sucesso | T5 |
+| Agendado vencido | Marcar realizado | Confirmação | Exame concluído com sucesso | TF12 |
+| Realizado | Editar ou cancelar | Qualquer data | O exame continua concluído | TF10 |
+| Cancelado | Editar ou concluir | Qualquer data | O exame continua cancelado | TF11 |
 
 ## 9. Massa de dados sugerida
 

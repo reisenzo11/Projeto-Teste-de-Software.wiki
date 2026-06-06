@@ -2,7 +2,7 @@
 
 RF01 – Cadastro de usuários (familiares responsáveis)
 
-*Classificação: Funcional
+* Classificação: Funcional
 - Descrição: O sistema deve permitir o cadastro de usuários do tipo familiar responsável, armazenando nome, e-mail, senha (hash), papel (FAMILIAR) e consentimento. Validações: e-mail único, senha mínima de 8 caracteres, confirmação de senha, campos obrigatórios.
 - Referência: HU01, RN01.
 

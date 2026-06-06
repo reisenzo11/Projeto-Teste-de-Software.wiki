@@ -100,12 +100,17 @@ A data de nascimento deve estar entre 1900-01-01 e a data atual.
 
 ### 5.3 Data de exame
 
-| Valor | Esperado | Caso |
-|---|---|---|
-| Ontem | Rejeitar | TF8 |
-| Hoje | Rejeitar | TF8 |
-| Amanhã | Aceitar | T4 |
-| Daqui a 5 dias | Aceitar e gerar lembrete | T6 |
+A data do exame deve ser futura.
+
+| Valor | Descrição | Esperado | Caso |
+|---|---|---|---|
+| Ontem | Data anterior à atual | Rejeitar | TF1 |
+| Hoje | Data atual inválida | Rejeitar | TF2 |
+| Amanhã | Limite mínimo válido | Aceitar | T1 |
+| Daqui a 5 dias | Data válida com lembrete | Aceitar e gerar lembrete | T2 |
+| Campo vazio | Nenhuma data informada | Rejeitar | TF3 |
+| Daqui a 30 dias | Data futura válida | Aceitar | T3 |
+| Daqui a 1 ano | Data muito futura | Aceitar | T4 |
 
 ### 5.4 Tentativas de login
 

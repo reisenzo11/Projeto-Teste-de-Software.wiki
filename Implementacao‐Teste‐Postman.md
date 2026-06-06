@@ -51,13 +51,19 @@
 
 
 
-<div><div><div dir="auto">
+<html>
+<body>
+<!--StartFragment--><html><head><style type="text/css"><!--br {mso-data-placement:same-cell;}--></style></head><body>
 Caso de Teste | Status Code | Significado | Mensagem Esperada (JSON) | Resposta Amigável ao Usuário
 -- | -- | -- | -- | --
 Cadastro Válido | 201 | Created | Cadastro realizado com sucesso | ✅ Cadastro realizado com sucesso! O idoso José Almeida foi cadastrado corretamente.
-Nome Inválido | 400 | Bad Request | Nome inválido | ❌ Nome inválido. O nome informado contém caracteres não permitidos.
-(Futuro) Campos obrigatórios ausentes | 400 | Bad Request | Campos obrigatórios ausentes | ❌ Por favor, preencha todos os campos obrigatórios.
-(Futuro) Idade inválida | 400 | Bad Request | Idade inválida | ❌ Idade inválida. Informe uma idade entre 60 e 120 anos.
+Nome Inválido | 400 | Bad Request | Nome inválido | ❌ Nome inválido. O nome informado contém caracteres não permitidos. Por favor, utilize apenas letras, acentos e espaços.
+Campos obrigatórios ausentes (Futuro) | 400 | Bad Request | Campos obrigatórios ausentes | ❌ Por favor, preencha todos os campos obrigatórios.
+Idade inválida (Futuro) | 400 | Bad Request | Idade inválida | ❌ Idade inválida. Informe uma idade entre 60 e 120 anos.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 </div></div><div><div style="height: 1px; width: 766px;"></div></div><div></div></div>
 <hr>

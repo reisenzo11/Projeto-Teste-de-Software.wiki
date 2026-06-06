@@ -86,12 +86,17 @@ A senha deve possuir no mínimo 8 caracteres.
 
 ### 5.2 Data de nascimento
 
-| Valor | Esperado | Caso |
-|---|---|---|
-| 1899-12-31 | Rejeitar | TF5 |
-| 1900-01-01 | Aceitar | T3 |
-| Hoje | Aceitar | T3 |
-| Amanhã | Rejeitar | TF5 |
+A data de nascimento deve estar entre 1900-01-01 e a data atual.
+
+| Valor | Descrição | Esperado | Caso |
+|---|---|---|---|
+| 1899-12-31 | Data abaixo do limite mínimo | Rejeitar | TF1 |
+| 1900-01-01 | Limite mínimo aceito | Aceitar | T1 |
+| Hoje | Data atual válida | Aceitar | T2 |
+| Amanhã | Data futura inválida | Rejeitar | TF2 |
+| Campo vazio | Nenhuma data informada | Rejeitar | TF3 |
+| 2000-05-10 | Data válida intermediária | Aceitar | T3 |
+| 2100-01-01 | Data muito futura | Rejeitar | TF4 |
 
 ### 5.3 Data de exame
 
